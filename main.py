@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Best Excuse Wins — writes one killer excuse for missing a deadline."""
+
+import os
+
+ENTRY = "I finished it on time, then my laptop autocorrected the deadline to next week."
+
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
